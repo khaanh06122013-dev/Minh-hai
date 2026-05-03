@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+            background-color: #fdfbf7;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.5;
+            background-color: #fdfbf7;
+        }
+        .header {
+            padding: 40pt 50pt;
+            background-color: #ffffff;
+            position: relative;
+        }
+        .header-top {
+            display: block;
+            margin-bottom: 20pt;
+        }
+        .profile-img-placeholder {
+            float: left;
+            width: 140pt;
+            height: 180pt;
+            background-color: #e0e0e0;
+            border-radius: 4px;
+            margin-right: 30pt;
+        }
+        .name-section {
+            float: left;
+            width: 300pt;
+        }
+        .name-title {
+            font-size: 32pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            color: #1a1a1a;
+            line-height: 1.1;
+        }
+        .sub-tags {
+            margin-top: 10pt;
+            color: #b08d57;
+            font-weight: bold;
+            font-size: 11pt;
+            text-transform: uppercase;
+        }
+        .intro-text {
+            margin-top: 15pt;
+            font-size: 10.5pt;
+            color: #444;
+            text-align: justify;
+        }
+        .clear { clear: both; }
+
+        .quote-section {
+            background-color: #f1f3f5;
+            padding: 20pt 50pt;
+            text-align: center;
+            font-weight: bold;
+            font-style: italic;
+            font-size: 11pt;
+            color: #222;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .section-white {
+            padding: 30pt 50pt;
+            background-color: #ffffff;
+        }
+        .section-title {
+            color: #a67c52;
+            font-size: 18pt;
+            margin-bottom: 20pt;
+        }
+        .columns {
+            display: table;
+            width: 100%;
+        }
+        .column {
+            display: table-cell;
+            width: 50%;
+            padding-right: 20pt;
+            vertical-align: top;
+            font-size: 10pt;
+        }
+        .list-item { margin-bottom: 12pt; }
+        .list-item strong { color: #a67c52; }
+
+        .section-beige {
+            padding: 35pt 50pt;
+            background-color: #f9f6f0;
+            text-align: center;
+        }
+        .cards {
+            margin-top: 25pt;
+            display: table;
+            width: 100%;
+            border-spacing: 15pt 0;
+        }
+        .card {
+            display: table-cell;
+            background-color: #f2e9d9;
+            padding: 15pt;
+            border-radius: 8pt;
+            width: 33%;
+            font-size: 9.5pt;
+            vertical-align: top;
+        }
+
+        .section-services {
+            padding: 40pt 50pt;
+            background-color: #ffffff;
+        }
+        .service-row {
+            display: table;
+            width: 100%;
+            border-spacing: 20pt 0;
+        }
+        .service-box {
+            display: table-cell;
+            width: 50%;
+            padding: 20pt;
+            border-radius: 4pt;
+            border: 1px solid #eee;
+            vertical-align: top;
+        }
+        .service-free { border-top: 10pt solid #c8d5b9; }
+        .service-paid { border-top: 10pt solid #84a59d; background-color: #f4f9f8; }
+
+        .footer-banner {
+            background-color: #1b2614;
+            color: #ffffff;
+            padding: 40pt 50pt;
+            text-align: center;
+        }
+        .footer-banner h2 { font-size: 24pt; margin: 0; }
+        
+        .contact-form {
+            padding: 40pt 50pt;
+            background-color: #ffffff;
+        }
+        .form-table { width: 100%; }
+        .form-input {
+            width: 100%;
+            padding: 8pt;
+            background-color: #f7f7f7;
+            border: 1px solid #e0e0e0;
+            margin-bottom: 10pt;
+            font-size: 9pt;
+            color: #888;
+        }
+        .submit-btn {
+            background-color: #1b2614;
+            color: white;
+            padding: 10pt 25pt;
+            border: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 10pt;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-top">
+            <div class="profile-img-placeholder"></div>
+            <div class="name-section">
+                <h1 class="name-title">NGUYỄN THỊ<br>MINH HẢI</h1>
+                <div class="sub-tags">• Chiến Lược &nbsp; • Lãnh Đạo &nbsp; • Khai Vấn</div>
+                <div class="intro-text">
+                    Với nền tảng vững chắc về chiến lược và lãnh đạo, mình đã trải qua hành trình tư vấn và đào tạo tại các tập đoàn lớn. Mình tin rằng giá trị thực sự của mỗi tổ chức và cá nhân nằm ở việc đánh thức tiềm năng bên trong và kết nối chúng với mục tiêu chung một cách bền vững.
+                </div>
+            </div>
+            <div class="clear"></div>
+        </div>
+    </div>
+
+    <div class="quote-section">
+        "KHAI VẤN LÀ MỘT KHOẢNG LẶNG ĐỂ BẠN NHÌN SÂU VÀO BÊN TRONG, ĐỂ THẤY NHỮNG ĐIỀU CHƯA THẤY VÀ BẮT ĐẦU NHỮNG ĐIỀU CHƯA DÁM."
+    </div>
+
+    <div class="section-white">
+        <h2 class="section-title">Một không gian để lắng nghe bản thân</h2>
+        <div class="columns">
+            <div class="column">
+                <div class="list-item"><strong>Khám phá tiềm năng:</strong> Nhận diện những thế mạnh độc bản mà bạn đang sở hữu.</div>
+                <div class="list-item"><strong>Thấu hiểu nội tại:</strong> Lắng nghe những tiếng nói bên trong để tìm sự bình an.</div>
+            </div>
+            <div class="column">
+                <div class="list-item"><strong>Chiến lược hành động:</strong> Chuyển hóa những suy nghĩ thành kế hoạch cụ thể.</div>
+                <div class="list-item"><strong>Kết nối ý nghĩa:</strong> Xây dựng các mối quan hệ dựa trên sự chân thành.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-beige">
+        <h2 style="margin: 0; color: #a67c52;">Bất cứ điều gì đang ở trong lòng bạn.</h2>
+        <div class="cards">
+            <div class="card">
+                <strong>Sự nghiệp & Định hướng</strong><br><br>
+                Tìm thấy ngọn hải đăng cho hành trình chuyên môn của bạn.
+            </div>
+            <div class="card">
+                <strong>Lãnh đạo & Đội ngũ</strong><br><br>
+                Xây dựng văn hóa thấu cảm và hiệu suất cao.
+            </div>
+            <div class="card">
+                <strong>Cân bằng & Tự tại</strong><br><br>
+                Học cách sống trọn vẹn trong từng khoảnh khắc hiện tại.
+            </div>
+        </div>
+    </div>
+
+    <div class="section-services">
+        <h2 style="text-align: center; font-size: 20pt;">Đồng hành cùng bạn</h2>
+        <div class="service-row">
+            <div class="service-box service-free">
+                <div style="font-weight: bold; color: #84a59d; margin-bottom: 5pt;">MIỄN PHÍ</div>
+                <div style="font-size: 12pt; font-weight: bold;">Buổi gặp gỡ đầu tiên</div>
+                <p style="font-size: 9pt; color: #666;">45-60 phút để chúng ta kết nối, tìm hiểu mong muốn của bạn và xem liệu chúng ta có "chạm" được nhau không.</p>
+            </div>
+            <div class="service-box service-paid">
+                <div style="font-weight: bold; color: #1b2614; margin-bottom: 5pt;">KHUYẾN NGHỊ</div>
+                <div style="font-size: 12pt; font-weight: bold;">Hành trình 6 buổi</div>
+                <p style="font-size: 9pt; color: #666;">Một lộ trình sâu sắc kéo dài trong 3 tháng để thực sự tạo ra những thay đổi chuyển hóa bền vững.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-banner">
+        <h2>Lan truyền tốt đẹp.</h2>
+        <p style="font-size: 10pt; opacity: 0.8; margin-top: 10pt;">
+            Mỗi cuộc trò chuyện là một hạt mầm cho sự thay đổi tích cực.
+        </p>
+    </div>
+
+    <div class="contact-form">
+        <h2 style="text-align: center; color: #b08d57; margin-bottom: 5pt;">Bắt đầu nào!</h2>
+        <p style="text-align: center; font-size: 10pt; margin-bottom: 25pt;">Hãy để lại thông tin, mình sẽ liên hệ với bạn trong vòng 48h.</p>
+        
+        <table class="form-table">
+            <tr>
+                <td style="width: 45%; vertical-align: top; padding-right: 20pt;">
+                    <div class="form-input">Họ và tên của bạn</div>
+                    <div class="form-input">Địa chỉ Email</div>
+                    <div class="form-input">Số điện thoại / Zalo</div>
+                </td>
+                <td style="width: 55%; vertical-align: top;">
+                    <div class="form-input" style="height: 50pt;">Bạn đang quan tâm đến điều gì nhất?</div>
+                    <div style="text-align: right;">
+                        <button class="submit-btn">Gửi cho mình nhé!</button>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
